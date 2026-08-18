@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deploy with Maclab"
+  short_description: "Publish a versioned static Maclab release"
+  default_prompt: "Use $deploymaclab to dry-run and then publish this static bundle to my Maclab server after showing the resolved target."

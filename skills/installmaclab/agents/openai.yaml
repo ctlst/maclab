@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install Maclab"
+  short_description: "Guide a modular two-Mac stack installation"
+  default_prompt: "Use $installmaclab to assess my Macs and guide me through only the Maclab modules I choose."

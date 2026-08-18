@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operate Maclab"
+  short_description: "Check and operate an installed Maclab stack"
+  default_prompt: "Use $operatemaclab to check my Maclab stack and identify the first unhealthy layer without restarting anything."
