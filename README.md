@@ -45,6 +45,10 @@ Use $installmaclab to assess my Macs and walk me through the setup. Explain what
 
 The friendly command name is “installmaclab.” Codex invokes skills with `$installmaclab`; another agent harness may use a slash command or a different skill syntax. If it does not discover Agent Skills automatically, point it directly at `skills/installmaclab/SKILL.md`.
 
+## Optional menu-bar utility
+
+[Clamshell Toggle](apps/clamshell-toggle/) is a small Mac app for switching system sleep on or off, with a downloadable universal macOS package.
+
 ## Safety model
 
 - Tailscale is the private management network.
